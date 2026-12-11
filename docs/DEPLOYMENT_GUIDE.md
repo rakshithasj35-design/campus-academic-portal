@@ -57,6 +57,7 @@ Your local `.env`, `*.pem`, `node_modules/`, and `dist/` are excluded via `.giti
 2. Set **Root Directory** to `frontend`.
 3. Add Environment Variable in Vercel:
    - `VITE_API_BASE_URL=https://<your-render-service>.onrender.com/api`
+   - You can copy `frontend/.env.example` locally as `frontend/.env.local` for local overrides.
    *(Tip: To use first-party same-origin cookies even when browsers block third-party cookies, add a rewrite in `frontend/vercel.json` mapping `/api/(.*)` to `https://<your-render-service>.onrender.com/api/$1` and leave `VITE_API_BASE_URL=/api`.)*
 4. Click **Deploy** and test `https://<your-app>.vercel.app/`.
 

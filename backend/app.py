@@ -43,8 +43,9 @@ def create_app():
         try:
             row = db.fetch_one("SELECT VERSION() AS mysql_version, DATABASE() AS db_name")
             return jsonify({"status": "ok", "database": row}), 200
-        except Exception as exc:
-            return jsonify({"status": "error", "detail": str(exc)}), 500
+        except Exception:
+            app.logger.exception("Database health check failed")
+            return jsonify({"status": "error", "detail": "Database unavailable"}), 500
 
     @app.route("/api/public/overview", methods=["GET"])
     def public_overview():
