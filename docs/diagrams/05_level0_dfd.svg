@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" font-family="Inter, Arial, sans-serif">
+  <rect width="980" height="540" fill="#ffffff"/>
+  <text x="490" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Level-0 Data Flow Diagram (Context Diagram)</text>
+  <text x="490" y="62" text-anchor="middle" font-size="13" fill="#475569">External Entities and Primary Data Flows — Student Attendance and Internal Marks Management System</text>
+
+  <defs>
+    <marker id="dfdarr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+
+  <!-- Central Process 0 -->
+  <circle cx="490" cy="270" r="115" fill="#eef2ff" stroke="#4f46e5" stroke-width="2.5"/>
+  <text x="490" y="232" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">Process 0</text>
+  <text x="490" y="258" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">Student Attendance</text>
+  <text x="490" y="278" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">&amp; Internal Marks</text>
+  <text x="490" y="298" text-anchor="middle" font-size="15" font-weight="800" fill="#1e1b4b">Management System</text>
+
+  <!-- External Entity: ADMIN (Left) -->
+  <rect x="45" y="220" width="150" height="80" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  <text x="120" y="266" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">ADMIN</text>
+
+  <!-- External Entity: FACULTY (Top Right) -->
+  <rect x="780" y="110" width="155" height="80" rx="6" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="857" y="156" text-anchor="middle" font-size="16" font-weight="700" fill="#134e4a">FACULTY</text>
+
+  <!-- External Entity: STUDENT (Bottom Right) -->
+  <rect x="780" y="350" width="155" height="80" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="857" y="396" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">STUDENT</text>
+
+  <!-- Admin <-> System Flows -->
+  <line x1="195" y1="242" x2="375" y2="242" stroke="#1e293b" stroke-width="1.8" marker-end="url(#dfdarr)"/>
+  <text x="285" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Sections, Students, Faculty,</text>
+  <text x="285" y="218" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Courses, Users, IA Config</text>
+
+  <line x1="375" y1="286" x2="195" y2="286" stroke="#1e293b" stroke-width="1.8" marker-end="url(#dfdarr)"/>
+  <text x="285" y="305" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">System Reports, Audit Logs,</text>
+  <text x="285" y="320" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Dashboard Statistics</text>
+
+  <!-- Faculty <-> System Flows -->
+  <line x1="780" y1="135" x2="585" y2="210" stroke="#1e293b" stroke-width="1.8" marker-end="url(#dfdarr)"/>
+  <text x="688" y="150" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a" transform="rotate(-21 688 150)">Daily Attendance &amp; IA Marks</text>
+
+  <line x1="598" y1="238" x2="780" y2="172" stroke="#1e293b" stroke-width="1.8" marker-end="url(#dfdarr)"/>
+  <text x="702" y="220" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a" transform="rotate(-20 702 220)">Assigned Courses &amp; Reports</text>
+
+  <!-- Student <-> System Flows -->
+  <line x1="780" y1="370" x2="598" y2="305" stroke="#1e293b" stroke-width="1.8" marker-end="url(#dfdarr)"/>
+  <text x="702" y="326" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a" transform="rotate(20 702 326)">Registration, Login, Profile Update</text>
+
+  <line x1="585" y1="332" x2="780" y2="405" stroke="#1e293b" stroke-width="1.8" marker-end="url(#dfdarr)"/>
+  <text x="680" y="388" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a" transform="rotate(20 680 388)">Attendance %, IA Marks &amp; Report</text>
+</svg>

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 860" font-family="Inter, Arial, sans-serif">
+  <rect width="1180" height="860" fill="#ffffff"/>
+  <text x="590" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Relational Schema: Student Attendance and Internal Marks System</text>
+  <text x="590" y="60" text-anchor="middle" font-size="13" fill="#475569">6 Core Relations (3NF) with Primary Keys, Foreign Key Arrows, Composite Keys, and Derived Fields</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  <!-- SECTION -->
+  <rect x="40" y="95" width="270" height="145" rx="6" fill="#fff" stroke="#4f46e5" stroke-width="1.8"/>
+  <rect x="40" y="95" width="270" height="32" rx="6" fill="#eef2ff"/>
+  <text x="175" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#1e1b4b">SECTION</text>
+  <text x="54" y="148" font-size="12" font-weight="700" fill="#4f46e5">PK</text>
+  <text x="92" y="148" font-size="12" font-weight="700" text-decoration="underline">Section_ID</text>
+  <text x="296" y="148" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <text x="92" y="172" font-size="12">Section_Name</text><text x="296" y="172" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(30)</text>
+  <text x="92" y="196" font-size="12">Semester</text><text x="296" y="196" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <text x="92" y="220" font-size="12">Department</text><text x="296" y="220" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(50)</text>
+
+  <!-- STUDENT -->
+  <rect x="420" y="95" width="320" height="245" rx="6" fill="#fff" stroke="#4f46e5" stroke-width="1.8"/>
+  <rect x="420" y="95" width="320" height="32" rx="6" fill="#eef2ff"/>
+  <text x="580" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#1e1b4b">STUDENT</text>
+  <text x="434" y="148" font-size="12" font-weight="700" fill="#4f46e5">PK</text>
+  <text x="476" y="148" font-size="12" font-weight="700" text-decoration="underline">Student_ID</text>
+  <text x="726" y="148" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <text x="476" y="174" font-size="12">First_Name</text><text x="726" y="174" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(30)</text>
+  <text x="476" y="198" font-size="12">Middle_Name (NULL)</text><text x="726" y="198" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(30)</text>
+  <text x="476" y="222" font-size="12">Last_Name</text><text x="726" y="222" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(30)</text>
+  <text x="434" y="246" font-size="11.5" font-weight="700" fill="#059669">UQ</text>
+  <text x="476" y="246" font-size="12">USN</text><text x="726" y="246" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(15)</text>
+  <text x="434" y="270" font-size="11.5" font-weight="700" fill="#059669">UQ</text>
+  <text x="476" y="270" font-size="12">Email</text><text x="726" y="270" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(50)</text>
+  <text x="476" y="294" font-size="12">Phone</text><text x="726" y="294" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(15)</text>
+  <rect x="422" y="304" width="316" height="28" fill="#fef3c7"/>
+  <text x="434" y="323" font-size="12" font-weight="700" fill="#b45309">FK</text>
+  <text x="476" y="323" font-size="12" font-weight="600">Section_ID</text>
+  <text x="726" y="323" text-anchor="end" font-size="11.5" fill="#78350f">INT NOT NULL</text>
+
+  <!-- FK: STUDENT.Section_ID -> SECTION.Section_ID -->
+  <polyline points="420,318 370,318 370,143 314,143" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="396" y="310" font-size="11.5" font-weight="700" fill="#0f172a">N</text>
+  <text x="322" y="136" font-size="11.5" font-weight="700" fill="#0f172a">1</text>
+
+  <!-- ATTENDANCE (Weak Entity) -->
+  <rect x="40" y="365" width="310" height="175" rx="6" fill="#fff" stroke="#4f46e5" stroke-width="1.8"/>
+  <rect x="40" y="365" width="310" height="32" rx="6" fill="#eef2ff"/>
+  <text x="195" y="386" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e1b4b">ATTENDANCE (Weak Entity)</text>
+  <rect x="42" y="402" width="306" height="24" fill="#fef3c7"/>
+  <text x="50" y="418" font-size="11" font-weight="700" fill="#b45309">PK,FK</text>
+  <text x="98" y="418" font-size="12" font-weight="700" text-decoration="underline">Student_ID</text><text x="336" y="418" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <rect x="42" y="428" width="306" height="24" fill="#fef3c7"/>
+  <text x="50" y="444" font-size="11" font-weight="700" fill="#b45309">PK,FK</text>
+  <text x="98" y="444" font-size="12" font-weight="700" text-decoration="underline">Course_ID</text><text x="336" y="444" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <text x="50" y="470" font-size="11" font-weight="700" fill="#4f46e5">PK</text>
+  <text x="98" y="470" font-size="12" font-weight="700" text-decoration="underline">Attendance_Date</text><text x="336" y="470" text-anchor="end" font-size="11.5" fill="#64748b">DATE</text>
+  <text x="98" y="494" font-size="12">Status</text><text x="336" y="494" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(7)</text>
+  <rect x="42" y="504" width="306" height="26" fill="#f1f5f9"/>
+  <text x="50" y="521" font-size="11" font-weight="700" fill="#64748b">DRV</text>
+  <text x="98" y="521" font-size="11.5" font-style="italic" fill="#475569">Attendance_Percentage</text>
+  <text x="336" y="521" text-anchor="end" font-size="11" font-style="italic" fill="#64748b">derived</text>
+
+  <!-- MARKS -->
+  <rect x="810" y="340" width="330" height="245" rx="6" fill="#fff" stroke="#4f46e5" stroke-width="1.8"/>
+  <rect x="810" y="340" width="330" height="32" rx="6" fill="#eef2ff"/>
+  <text x="975" y="361" text-anchor="middle" font-size="14" font-weight="700" fill="#1e1b4b">MARKS</text>
+  <text x="824" y="393" font-size="12" font-weight="700" fill="#4f46e5">PK</text>
+  <text x="866" y="393" font-size="12" font-weight="700" text-decoration="underline">Marks_ID</text><text x="1126" y="393" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <text x="866" y="418" font-size="12">IA1_Marks</text><text x="1126" y="418" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <text x="866" y="442" font-size="12">IA2_Marks</text><text x="1126" y="442" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <text x="866" y="466" font-size="12">IA3_Marks</text><text x="1126" y="466" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <text x="866" y="490" font-size="12">Assignment_Marks</text><text x="1126" y="490" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <rect x="812" y="500" width="326" height="24" fill="#f1f5f9"/>
+  <text x="824" y="516" font-size="11" font-weight="700" fill="#64748b">DRV</text>
+  <text x="866" y="516" font-size="11.5" font-style="italic" fill="#475569">Total_IA_Marks</text>
+  <text x="1126" y="516" text-anchor="end" font-size="11" font-style="italic" fill="#64748b">derived</text>
+  <rect x="812" y="527" width="326" height="24" fill="#fef3c7"/>
+  <text x="824" y="543" font-size="11.5" font-weight="700" fill="#b45309">FK</text>
+  <text x="866" y="543" font-size="12" font-weight="600">Student_ID</text><text x="1126" y="543" text-anchor="end" font-size="11.5" fill="#78350f">INT NOT NULL</text>
+  <rect x="812" y="553" width="326" height="24" fill="#fef3c7"/>
+  <text x="824" y="569" font-size="11.5" font-weight="700" fill="#b45309">FK</text>
+  <text x="866" y="569" font-size="12" font-weight="600">Course_ID</text><text x="1126" y="569" text-anchor="end" font-size="11.5" fill="#78350f">INT NOT NULL</text>
+
+  <!-- COURSE -->
+  <rect x="420" y="610" width="310" height="175" rx="6" fill="#fff" stroke="#4f46e5" stroke-width="1.8"/>
+  <rect x="420" y="610" width="310" height="32" rx="6" fill="#eef2ff"/>
+  <text x="575" y="631" text-anchor="middle" font-size="14" font-weight="700" fill="#1e1b4b">COURSE</text>
+  <text x="434" y="662" font-size="12" font-weight="700" fill="#4f46e5">PK</text>
+  <text x="476" y="662" font-size="12" font-weight="700" text-decoration="underline">Course_ID</text><text x="716" y="662" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <text x="434" y="688" font-size="11.5" font-weight="700" fill="#059669">UQ</text>
+  <text x="476" y="688" font-size="12">Course_Code</text><text x="716" y="688" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(10)</text>
+  <text x="476" y="714" font-size="12">Course_Name</text><text x="716" y="714" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(60)</text>
+  <text x="476" y="740" font-size="12">Credits</text><text x="716" y="740" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <rect x="422" y="750" width="306" height="26" fill="#fef3c7"/>
+  <text x="434" y="768" font-size="11.5" font-weight="700" fill="#b45309">FK</text>
+  <text x="476" y="768" font-size="12" font-weight="600">Faculty_ID</text><text x="716" y="768" text-anchor="end" font-size="11.5" fill="#78350f">INT NOT NULL</text>
+
+  <!-- FACULTY -->
+  <rect x="830" y="640" width="300" height="165" rx="6" fill="#fff" stroke="#4f46e5" stroke-width="1.8"/>
+  <rect x="830" y="640" width="300" height="32" rx="6" fill="#eef2ff"/>
+  <text x="980" y="661" text-anchor="middle" font-size="14" font-weight="700" fill="#1e1b4b">FACULTY</text>
+  <text x="844" y="692" font-size="12" font-weight="700" fill="#4f46e5">PK</text>
+  <text x="886" y="692" font-size="12" font-weight="700" text-decoration="underline">Faculty_ID</text><text x="1116" y="692" text-anchor="end" font-size="11.5" fill="#64748b">INT</text>
+  <text x="886" y="718" font-size="12">Faculty_Name</text><text x="1116" y="718" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(50)</text>
+  <text x="886" y="742" font-size="12">Email (UQ)</text><text x="1116" y="742" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(50)</text>
+  <text x="886" y="766" font-size="12">Phone</text><text x="1116" y="766" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(15)</text>
+  <text x="886" y="790" font-size="12">Department</text><text x="1116" y="790" text-anchor="end" font-size="11.5" fill="#64748b">VARCHAR(50)</text>
+
+  <!-- FK Arrows -->
+  <polyline points="350,414 480,414 480,344" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <polyline points="350,440 480,440 480,606" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <polyline points="810,539 660,539 660,344" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <polyline points="810,565 620,565 620,606" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <polyline points="730,763 780,763 780,688 826,688" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Technical Tables Footer Note -->
+  <rect x="40" y="805" width="740" height="42" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="56" y="831" font-size="12" fill="#334155">
+    <tspan font-weight="700">Additional Technical Tables (Separated):</tspan> USERS (Auth/RBAC), AUDIT_LOG (Trigger History), IA_SCHEME_CONFIG (Configurable IA Rules)
+  </text>
+</svg>

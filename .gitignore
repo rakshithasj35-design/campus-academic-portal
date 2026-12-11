@@ -1,0 +1,28 @@
+# Environment secrets & certificates
+.env
+backend/.env
+*.env.local
+*.pem
+*.crt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Database backups
+*.sql.gz
+backups/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

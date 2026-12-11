@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" font-family="Inter, Arial, sans-serif">
+  <rect width="980" height="540" fill="#ffffff"/>
+  <text x="490" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Three-Tier Architecture</text>
+  <text x="490" y="62" text-anchor="middle" font-size="13" fill="#475569">Student Attendance and Internal Marks Management System</text>
+
+  <defs>
+    <marker id="arr2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4f46e5"/>
+    </marker>
+  </defs>
+
+  <!-- Tier 1: Presentation -->
+  <rect x="70" y="100" width="240" height="360" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="190" y="132" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">Tier 1: Presentation Layer</text>
+  <text x="190" y="152" text-anchor="middle" font-size="12" fill="#3b82f6">React.js SPA (Vite + Router)</text>
+  <rect x="92" y="175" width="196" height="48" rx="8" fill="#fff" stroke="#93c5fd"/>
+  <text x="190" y="204" text-anchor="middle" font-size="12.5" font-weight="600">Public Portal (6 Pages)</text>
+  <rect x="92" y="236" width="196" height="48" rx="8" fill="#fff" stroke="#93c5fd"/>
+  <text x="190" y="265" text-anchor="middle" font-size="12.5" font-weight="600">Admin Portal (26 Pages)</text>
+  <rect x="92" y="297" width="196" height="48" rx="8" fill="#fff" stroke="#93c5fd"/>
+  <text x="190" y="326" text-anchor="middle" font-size="12.5" font-weight="600">Faculty Portal (13 Pages)</text>
+  <rect x="92" y="358" width="196" height="48" rx="8" fill="#fff" stroke="#93c5fd"/>
+  <text x="190" y="387" text-anchor="middle" font-size="12.5" font-weight="600">Student Portal (14 Pages)</text>
+  <text x="190" y="438" text-anchor="middle" font-size="11.5" fill="#475569">Axios + Session Cookies</text>
+
+  <!-- Tier 2: Application -->
+  <rect x="370" y="100" width="240" height="360" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="490" y="132" text-anchor="middle" font-size="15" font-weight="700" fill="#312e81">Tier 2: Application Layer</text>
+  <text x="490" y="152" text-anchor="middle" font-size="12" fill="#4f46e5">Python Flask REST API</text>
+  <rect x="392" y="175" width="196" height="50" rx="8" fill="#fff" stroke="#a5b4fc"/>
+  <text x="490" y="198" text-anchor="middle" font-size="12" font-weight="600">Auth &amp; RBAC Middleware</text>
+  <text x="490" y="214" text-anchor="middle" font-size="11" fill="#64748b">Werkzeug Hashing + Sessions</text>
+  <rect x="392" y="238" width="196" height="50" rx="8" fill="#fff" stroke="#a5b4fc"/>
+  <text x="490" y="261" text-anchor="middle" font-size="12" font-weight="600">CRUD &amp; Search Blueprints</text>
+  <text x="490" y="277" text-anchor="middle" font-size="11" fill="#64748b">Student, Faculty, Section, Course</text>
+  <rect x="392" y="301" width="196" height="50" rx="8" fill="#fff" stroke="#a5b4fc"/>
+  <text x="490" y="324" text-anchor="middle" font-size="12" font-weight="600">Attendance &amp; Marks API</text>
+  <text x="490" y="340" text-anchor="middle" font-size="11" fill="#64748b">Configurable IA Engine</text>
+  <rect x="392" y="364" width="196" height="50" rx="8" fill="#fff" stroke="#a5b4fc"/>
+  <text x="490" y="387" text-anchor="middle" font-size="12" font-weight="600">Reports &amp; Admin API</text>
+  <text x="490" y="403" text-anchor="middle" font-size="11" fill="#64748b">Parameterized SQL Queries</text>
+  <text x="490" y="438" text-anchor="middle" font-size="11.5" fill="#475569">MySQL Connector Pool</text>
+
+  <!-- Tier 3: Data -->
+  <rect x="670" y="100" width="240" height="360" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="790" y="132" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">Tier 3: Data Layer</text>
+  <text x="790" y="152" text-anchor="middle" font-size="12" fill="#059669">MySQL 8.0 Server (InnoDB)</text>
+  <rect x="692" y="175" width="196" height="54" rx="8" fill="#fff" stroke="#6ee7b7"/>
+  <text x="790" y="198" text-anchor="middle" font-size="12" font-weight="600">6 Core Normalized Tables</text>
+  <text x="790" y="214" text-anchor="middle" font-size="11" fill="#64748b">SECTION, STUDENT, COURSE, ...</text>
+  <rect x="692" y="242" width="196" height="50" rx="8" fill="#fff" stroke="#6ee7b7"/>
+  <text x="790" y="265" text-anchor="middle" font-size="12" font-weight="600">USERS, AUDIT_LOG, CONFIG</text>
+  <text x="790" y="281" text-anchor="middle" font-size="11" fill="#64748b">Technical Tables</text>
+  <rect x="692" y="305" width="196" height="50" rx="8" fill="#fff" stroke="#6ee7b7"/>
+  <text x="790" y="328" text-anchor="middle" font-size="12" font-weight="600">7 Triggers &amp; Constraints</text>
+  <text x="790" y="344" text-anchor="middle" font-size="11" fill="#64748b">Validation + Audit Trail</text>
+  <rect x="692" y="368" width="196" height="50" rx="8" fill="#fff" stroke="#6ee7b7"/>
+  <text x="790" y="391" text-anchor="middle" font-size="12" font-weight="600">Procedures, Cursor, ACID</text>
+  <text x="790" y="407" text-anchor="middle" font-size="11" fill="#64748b">Indexes + Transactions</text>
+
+  <!-- Arrows -->
+  <line x1="312" y1="265" x2="366" y2="265" stroke="#4f46e5" stroke-width="2.2" marker-end="url(#arr2)"/>
+  <line x1="366" y1="295" x2="312" y2="295" stroke="#4f46e5" stroke-width="2.2" marker-end="url(#arr2)"/>
+  <text x="340" y="255" text-anchor="middle" font-size="11" font-weight="600" fill="#312e81">JSON</text>
+  <text x="340" y="313" text-anchor="middle" font-size="11" font-weight="600" fill="#312e81">HTTP</text>
+
+  <line x1="612" y1="265" x2="666" y2="265" stroke="#4f46e5" stroke-width="2.2" marker-end="url(#arr2)"/>
+  <line x1="666" y1="295" x2="612" y2="295" stroke="#4f46e5" stroke-width="2.2" marker-end="url(#arr2)"/>
+  <text x="640" y="255" text-anchor="middle" font-size="11" font-weight="600" fill="#312e81">SQL</text>
+  <text x="640" y="313" text-anchor="middle" font-size="11" font-weight="600" fill="#312e81">Rows</text>
+</svg>

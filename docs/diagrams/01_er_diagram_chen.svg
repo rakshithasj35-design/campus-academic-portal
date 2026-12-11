@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1320" font-family="Inter, Arial, sans-serif">
+  <rect width="1120" height="1320" fill="#ffffff"/>
+  <text x="560" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">ER Diagram: Student Attendance and Internal Marks System</text>
+  <text x="560" y="62" text-anchor="middle" font-size="13" fill="#475569">Chen Notation — Preserving 6 Core Entities, Weak Entity ATTENDANCE, Composite Student_Name, and Derived Attributes</text>
+
+  <!-- Legend -->
+  <rect x="40" y="80" width="1040" height="58" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="60" y="96" width="30" height="22" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+  <text x="98" y="112" font-size="12" fill="#1e293b">Entity</text>
+  <rect x="155" y="94" width="32" height="24" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+  <rect x="159" y="98" width="24" height="16" fill="none" stroke="#4f46e5" stroke-width="1.2"/>
+  <text x="195" y="112" font-size="12" fill="#1e293b">Weak Entity</text>
+  <polygon points="295,107 315,93 335,107 315,121" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="342" y="112" font-size="12" fill="#1e293b">Relationship</text>
+  <polygon points="430,107 452,92 474,107 452,122" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+  <polygon points="436,107 452,96 468,107 452,118" fill="none" stroke="#ea580c" stroke-width="1.1"/>
+  <text x="482" y="112" font-size="12" fill="#1e293b">Identifying Rel.</text>
+  <ellipse cx="600" cy="107" rx="22" ry="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="630" y="112" font-size="12" fill="#1e293b">Attribute</text>
+  <ellipse cx="715" cy="107" rx="22" ry="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="744" y="112" font-size="12" fill="#1e293b">Derived</text>
+  <line x1="810" y1="104" x2="842" y2="104" stroke="#334155" stroke-width="1.6"/>
+  <line x1="810" y1="109" x2="842" y2="109" stroke="#334155" stroke-width="1.6"/>
+  <text x="850" y="112" font-size="12" fill="#1e293b">Total Participation</text>
+  <text x="975" y="112" font-size="12" font-weight="600" text-decoration="underline" fill="#0f172a">PK</text>
+  <text x="1002" y="112" font-size="12" fill="#1e293b">/ FK</text>
+
+  <!-- SECTION Entity -->
+  <rect x="480" y="175" width="160" height="50" rx="4" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="560" y="205" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">SECTION</text>
+  <!-- SECTION Attributes -->
+  <line x1="480" y1="190" x2="360" y2="178" stroke="#64748b"/>
+  <ellipse cx="300" cy="175" rx="64" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="300" y="180" text-anchor="middle" font-size="12" font-weight="700" text-decoration="underline" fill="#064e3b">Section_ID</text>
+
+  <line x1="480" y1="212" x2="360" y2="225" stroke="#64748b"/>
+  <ellipse cx="295" cy="228" rx="68" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="295" y="233" text-anchor="middle" font-size="12" fill="#064e3b">Section_Name</text>
+
+  <line x1="640" y1="190" x2="760" y2="178" stroke="#64748b"/>
+  <ellipse cx="820" cy="175" rx="58" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="820" y="180" text-anchor="middle" font-size="12" fill="#064e3b">Semester</text>
+
+  <line x1="640" y1="212" x2="760" y2="225" stroke="#64748b"/>
+  <ellipse cx="825" cy="228" rx="64" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="825" y="233" text-anchor="middle" font-size="12" fill="#064e3b">Department</text>
+
+  <!-- Contains Relationship (SECTION 1:N STUDENT) -->
+  <line x1="560" y1="225" x2="560" y2="275" stroke="#334155" stroke-width="1.8"/>
+  <text x="572" y="255" font-size="13" font-weight="700" fill="#0f172a">1</text>
+  <polygon points="560,275 620,305 560,335 500,305" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+  <text x="560" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">Contains</text>
+  <!-- Total participation double line -->
+  <line x1="557" y1="335" x2="557" y2="385" stroke="#334155" stroke-width="1.8"/>
+  <line x1="563" y1="335" x2="563" y2="385" stroke="#334155" stroke-width="1.8"/>
+  <text x="575" y="366" font-size="13" font-weight="700" fill="#0f172a">N</text>
+
+  <!-- STUDENT Entity -->
+  <rect x="480" y="385" width="160" height="52" rx="4" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="560" y="416" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">STUDENT</text>
+
+  <!-- STUDENT Attributes -->
+  <line x1="480" y1="395" x2="365" y2="360" stroke="#64748b"/>
+  <ellipse cx="305" cy="355" rx="64" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="305" y="360" text-anchor="middle" font-size="12" font-weight="700" text-decoration="underline" fill="#064e3b">Student_ID</text>
+
+  <!-- Composite Student_Name -->
+  <line x1="480" y1="412" x2="380" y2="412" stroke="#64748b"/>
+  <ellipse cx="315" cy="412" rx="68" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <text x="315" y="417" text-anchor="middle" font-size="12" font-weight="600" fill="#064e3b">Student_Name</text>
+
+  <line x1="255" y1="402" x2="180" y2="368" stroke="#64748b"/>
+  <ellipse cx="122" cy="364" rx="58" ry="16" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="122" y="368" text-anchor="middle" font-size="11" fill="#064e3b">First_Name</text>
+
+  <line x1="247" y1="412" x2="180" y2="412" stroke="#64748b"/>
+  <ellipse cx="122" cy="412" rx="60" ry="16" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="122" y="416" text-anchor="middle" font-size="11" fill="#064e3b">Middle_Name</text>
+
+  <line x1="255" y1="422" x2="180" y2="458" stroke="#64748b"/>
+  <ellipse cx="122" cy="462" rx="58" ry="16" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="122" y="466" text-anchor="middle" font-size="11" fill="#064e3b">Last_Name</text>
+
+  <line x1="480" y1="430" x2="365" y2="466" stroke="#64748b"/>
+  <ellipse cx="305" cy="470" rx="55" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="305" y="475" text-anchor="middle" font-size="12" fill="#064e3b">USN (UQ)</text>
+
+  <!-- STUDENT right attributes -->
+  <line x1="640" y1="395" x2="760" y2="352" stroke="#64748b"/>
+  <ellipse cx="832" cy="348" rx="74" ry="18" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="832" y="353" text-anchor="middle" font-size="12" stroke-dasharray="2,2" fill="#78350f">Section_ID (FK)</text>
+
+  <line x1="640" y1="412" x2="765" y2="405" stroke="#64748b"/>
+  <ellipse cx="825" cy="404" rx="58" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="825" y="409" text-anchor="middle" font-size="12" fill="#064e3b">Email</text>
+
+  <line x1="640" y1="428" x2="765" y2="454" stroke="#64748b"/>
+  <ellipse cx="825" cy="456" rx="58" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="825" y="461" text-anchor="middle" font-size="12" fill="#064e3b">Phone</text>
+
+  <!-- Has (Identifying Rel: STUDENT 1:N ATTENDANCE) -->
+  <line x1="510" y1="437" x2="430" y2="515" stroke="#334155" stroke-width="1.8"/>
+  <text x="480" y="484" font-size="13" font-weight="700" fill="#0f172a">1</text>
+  <polygon points="415,515 475,548 415,581 355,548" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+  <polygon points="415,522 465,548 415,574 365,548" fill="none" stroke="#ea580c" stroke-width="1.3"/>
+  <text x="415" y="553" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">Has</text>
+  <line x1="412" y1="581" x2="412" y2="640" stroke="#334155" stroke-width="1.8"/>
+  <line x1="418" y1="581" x2="418" y2="640" stroke="#334155" stroke-width="1.8"/>
+  <text x="428" y="616" font-size="13" font-weight="700" fill="#0f172a">N</text>
+
+  <!-- Obtains (STUDENT 1:N MARKS) -->
+  <line x1="610" y1="437" x2="690" y2="515" stroke="#334155" stroke-width="1.8"/>
+  <text x="640" y="484" font-size="13" font-weight="700" fill="#0f172a">1</text>
+  <polygon points="705,515 765,548 705,581 645,548" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+  <text x="705" y="553" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">Obtains</text>
+  <line x1="702" y1="581" x2="702" y2="640" stroke="#334155" stroke-width="1.8"/>
+  <line x1="708" y1="581" x2="708" y2="640" stroke="#334155" stroke-width="1.8"/>
+  <text x="718" y="616" font-size="13" font-weight="700" fill="#0f172a">N</text>
+
+  <!-- ATTENDANCE (Weak Entity - Double Rectangle) -->
+  <rect x="330" y="640" width="170" height="58" rx="4" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <rect x="335" y="645" width="160" height="48" rx="2" fill="none" stroke="#4f46e5" stroke-width="1.4"/>
+  <text x="415" y="674" text-anchor="middle" font-size="14" font-weight="700" fill="#1e1b4b">ATTENDANCE</text>
+
+  <!-- ATTENDANCE Attributes -->
+  <line x1="330" y1="648" x2="230" y2="600" stroke="#64748b"/>
+  <ellipse cx="165" cy="596" rx="74" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="165" y="601" text-anchor="middle" font-size="11.5" font-weight="600" fill="#064e3b">Attendance_Date</text>
+  <line x1="115" y1="604" x2="215" y2="604" stroke="#064e3b" stroke-dasharray="3,2" stroke-width="1.3"/>
+
+  <line x1="330" y1="664" x2="225" y2="650" stroke="#64748b"/>
+  <ellipse cx="165" cy="648" rx="58" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="165" y="653" text-anchor="middle" font-size="12" fill="#064e3b">Status</text>
+
+  <line x1="330" y1="680" x2="235" y2="698" stroke="#64748b"/>
+  <ellipse cx="160" cy="700" rx="82" ry="18" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="160" y="705" text-anchor="middle" font-size="11.5" fill="#064e3b">Attendance_Percentage</text>
+
+  <line x1="330" y1="692" x2="235" y2="748" stroke="#64748b"/>
+  <ellipse cx="168" cy="752" rx="72" ry="17" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="168" y="757" text-anchor="middle" font-size="11.5" fill="#78350f">Student_ID (FK)</text>
+
+  <line x1="355" y1="698" x2="255" y2="796" stroke="#64748b"/>
+  <ellipse cx="195" cy="802" rx="72" ry="17" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="195" y="807" text-anchor="middle" font-size="11.5" fill="#78350f">Course_ID (FK)</text>
+
+  <!-- MARKS Entity -->
+  <rect x="625" y="640" width="160" height="54" rx="4" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="705" y="672" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">MARKS</text>
+
+  <!-- MARKS Attributes -->
+  <line x1="785" y1="646" x2="880" y2="572" stroke="#64748b"/>
+  <ellipse cx="945" cy="568" rx="64" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="945" y="573" text-anchor="middle" font-size="12" font-weight="700" text-decoration="underline" fill="#064e3b">Marks_ID</text>
+
+  <line x1="785" y1="654" x2="885" y2="612" stroke="#64748b"/>
+  <ellipse cx="945" cy="610" rx="60" ry="16" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="945" y="615" text-anchor="middle" font-size="11.5" fill="#064e3b">IA1_Marks</text>
+
+  <line x1="785" y1="664" x2="885" y2="652" stroke="#64748b"/>
+  <ellipse cx="945" cy="650" rx="60" ry="16" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="945" y="655" text-anchor="middle" font-size="11.5" fill="#064e3b">IA2_Marks</text>
+
+  <line x1="785" y1="674" x2="885" y2="690" stroke="#64748b"/>
+  <ellipse cx="945" cy="690" rx="60" ry="16" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="945" y="695" text-anchor="middle" font-size="11.5" fill="#064e3b">IA3_Marks</text>
+
+  <line x1="785" y1="684" x2="880" y2="730" stroke="#64748b"/>
+  <ellipse cx="955" cy="732" rx="74" ry="16" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="955" y="737" text-anchor="middle" font-size="11.5" fill="#064e3b">Assignment_Marks</text>
+
+  <line x1="785" y1="690" x2="880" y2="774" stroke="#64748b"/>
+  <ellipse cx="950" cy="776" rx="72" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="950" y="781" text-anchor="middle" font-size="11.5" fill="#064e3b">Total_IA_Marks</text>
+
+  <line x1="765" y1="694" x2="860" y2="818" stroke="#64748b"/>
+  <ellipse cx="928" cy="822" rx="70" ry="16" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+  <text x="928" y="827" text-anchor="middle" font-size="11.5" fill="#78350f">Student_ID (FK)</text>
+
+  <line x1="740" y1="694" x2="835" y2="864" stroke="#64748b"/>
+  <ellipse cx="900" cy="868" rx="70" ry="16" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+  <text x="900" y="873" text-anchor="middle" font-size="11.5" fill="#78350f">Course_ID (FK)</text>
+
+  <!-- Records (Identifying Rel: COURSE 1:N ATTENDANCE) -->
+  <line x1="412" y1="698" x2="412" y2="762" stroke="#334155" stroke-width="1.8"/>
+  <line x1="418" y1="698" x2="418" y2="762" stroke="#334155" stroke-width="1.8"/>
+  <text x="428" y="734" font-size="13" font-weight="700" fill="#0f172a">N</text>
+  <polygon points="415,762 478,795 415,828 352,795" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+  <polygon points="415,769 468,795 415,821 362,795" fill="none" stroke="#ea580c" stroke-width="1.3"/>
+  <text x="415" y="800" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">Records</text>
+  <line x1="415" y1="828" x2="510" y2="915" stroke="#334155" stroke-width="1.8"/>
+  <text x="478" y="875" font-size="13" font-weight="700" fill="#0f172a">1</text>
+
+  <!-- Contains (COURSE 1:N MARKS) -->
+  <line x1="702" y1="694" x2="702" y2="762" stroke="#334155" stroke-width="1.8"/>
+  <line x1="708" y1="694" x2="708" y2="762" stroke="#334155" stroke-width="1.8"/>
+  <text x="718" y="734" font-size="13" font-weight="700" fill="#0f172a">N</text>
+  <polygon points="705,762 768,795 705,828 642,795" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+  <text x="705" y="800" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">Contains</text>
+  <line x1="705" y1="828" x2="610" y2="915" stroke="#334155" stroke-width="1.8"/>
+  <text x="640" y="875" font-size="13" font-weight="700" fill="#0f172a">1</text>
+
+  <!-- COURSE Entity -->
+  <rect x="480" y="915" width="160" height="52" rx="4" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="560" y="946" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">COURSE</text>
+
+  <!-- COURSE Attributes -->
+  <line x1="480" y1="928" x2="360" y2="912" stroke="#64748b"/>
+  <ellipse cx="300" cy="910" rx="64" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="300" y="915" text-anchor="middle" font-size="12" font-weight="700" text-decoration="underline" fill="#064e3b">Course_ID</text>
+
+  <line x1="480" y1="952" x2="360" y2="966" stroke="#64748b"/>
+  <ellipse cx="295" cy="968" rx="68" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="295" y="973" text-anchor="middle" font-size="12" fill="#064e3b">Course_Code (UQ)</text>
+
+  <line x1="640" y1="924" x2="765" y2="910" stroke="#64748b"/>
+  <ellipse cx="830" cy="908" rx="66" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="830" y="913" text-anchor="middle" font-size="12" fill="#064e3b">Course_Name</text>
+
+  <line x1="640" y1="944" x2="765" y2="956" stroke="#64748b"/>
+  <ellipse cx="825" cy="958" rx="54" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="825" y="963" text-anchor="middle" font-size="12" fill="#064e3b">Credits</text>
+
+  <line x1="640" y1="964" x2="760" y2="1006" stroke="#64748b"/>
+  <ellipse cx="828" cy="1010" rx="70" ry="17" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="828" y="1015" text-anchor="middle" font-size="12" fill="#78350f">Faculty_ID (FK)</text>
+
+  <!-- Handles (FACULTY 1:N COURSE) -->
+  <line x1="557" y1="967" x2="557" y2="1025" stroke="#334155" stroke-width="1.8"/>
+  <line x1="563" y1="967" x2="563" y2="1025" stroke="#334155" stroke-width="1.8"/>
+  <text x="575" y="1002" font-size="13" font-weight="700" fill="#0f172a">N</text>
+  <polygon points="560,1025 622,1058 560,1091 498,1058" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
+  <text x="560" y="1063" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">Handles</text>
+  <line x1="560" y1="1091" x2="560" y2="1145" stroke="#334155" stroke-width="1.8"/>
+  <text x="572" y="1124" font-size="13" font-weight="700" fill="#0f172a">1</text>
+
+  <!-- FACULTY Entity -->
+  <rect x="480" y="1145" width="160" height="52" rx="4" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="560" y="1176" text-anchor="middle" font-size="15" font-weight="700" fill="#1e1b4b">FACULTY</text>
+
+  <!-- FACULTY Attributes -->
+  <line x1="480" y1="1156" x2="360" y2="1132" stroke="#64748b"/>
+  <ellipse cx="300" cy="1130" rx="64" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="300" y="1135" text-anchor="middle" font-size="12" font-weight="700" text-decoration="underline" fill="#064e3b">Faculty_ID</text>
+
+  <line x1="480" y1="1172" x2="360" y2="1180" stroke="#64748b"/>
+  <ellipse cx="295" cy="1182" rx="68" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="295" y="1187" text-anchor="middle" font-size="12" fill="#064e3b">Faculty_Name</text>
+
+  <line x1="480" y1="1188" x2="365" y2="1232" stroke="#64748b"/>
+  <ellipse cx="305" cy="1234" rx="58" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="305" y="1239" text-anchor="middle" font-size="12" fill="#064e3b">Email</text>
+
+  <line x1="640" y1="1160" x2="765" y2="1142" stroke="#64748b"/>
+  <ellipse cx="825" cy="1140" rx="56" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="825" y="1145" text-anchor="middle" font-size="12" fill="#064e3b">Phone</text>
+
+  <line x1="640" y1="1184" x2="765" y2="1206" stroke="#64748b"/>
+  <ellipse cx="830" cy="1208" rx="64" ry="17" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="830" y="1213" text-anchor="middle" font-size="12" fill="#064e3b">Department</text>
+</svg>
