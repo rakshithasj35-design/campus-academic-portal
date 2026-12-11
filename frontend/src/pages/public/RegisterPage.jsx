@@ -6,6 +6,7 @@ import { AlertBanner, PageHeader } from "../../components/UI";
 export default function RegisterPage() {
   const navigate = useNavigate();
   const [sections, setSections] = useState([]);
+  const [loadingSections, setLoadingSections] = useState(true);
   const [form, setForm] = useState({
     first_name: "",
     middle_name: "",
@@ -22,16 +23,15 @@ export default function RegisterPage() {
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
+    setLoadingSections(true);
     api
       .get("/sections/public")
       .then((res) => {
         const list = res.data?.sections || [];
         setSections(list);
-        if (list.length > 0) {
-          setForm((prev) => ({ ...prev, section_id: String(list[0].Section_ID) }));
-        }
       })
-      .catch(() => setError("Unable to load academic sections from the server."));
+      .catch(() => setError("Unable to load academic sections from the server."))
+      .finally(() => setLoadingSections(false));
   }, []);
 
   const handleSubmit = async (e) => {
@@ -122,7 +122,15 @@ export default function RegisterPage() {
                 required
                 value={form.section_id}
                 onChange={(e) => setForm({ ...form, section_id: e.target.value })}
+                disabled={loadingSections || sections.length === 0}
               >
+                <option value="" disabled>
+                  {loadingSections
+                    ? "Loading sections..."
+                    : sections.length === 0
+                      ? "No sections available"
+                      : "Select a section"}
+                </option>
                 {sections.map((s) => (
                   <option key={s.Section_ID} value={s.Section_ID}>
                     {s.Department} — Sem {s.Semester} (Sec {s.Section_Name})
